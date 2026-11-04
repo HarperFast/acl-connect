@@ -1,7 +1,7 @@
 {
-  "name": "@harperdb/acl-connect",
+  "name": "@harperfast/acl-connect",
   "version": "1.0.10",
-  "description": "A component for defining pub/sub (MQTT) topics and their access control lists (ACLs) in HarperDB",
+  "description": "A component for defining pub/sub (MQTT) topics and their access control lists (ACLs) in Harper",
   "type": "module",
   "license": "Apache-2.0"
 }
